@@ -1,8 +1,5 @@
 # 🚀 ULTRA-ADVANCED DATATHON COMPETITION SOLUTION
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 Bu proje, datathon yarışması için hazırlanmış **çok gelişmiş ve yaratıcı** çözümler içerir. Her `user_session` için `session_value` tahmin etmeyi amaçlar.
 
 ## 🌟 **ÇALIŞAN ÇÖZÜM YAKLAŞIMLARI**
